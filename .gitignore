@@ -1,0 +1,56 @@
+# Python virtual environment
+/venv/
+/env/
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE and editor specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Operating System generated files
+.DS_Store
+Thumbs.db
+
+# Datasets
+*.xlsx
+*.csv
+*.db
+
+# Files from the problem statement
+Experiment_vol1.xlsx
+Experiment_vol2.xlsx
+Experiment_vol3.xlsx
+Geom_vol1.xlsx
+Geom_vol2.xlsx
+Geom_vol3.xlsx
+
+# Machine Learning Models and Outputs
+*.pkl
+*.joblib
+*.h5
+*.model
+
+# Reports and visualizations
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.html
+
+# Log files
+*.log
+
+# Temporary files
+*~
