@@ -1,8 +1,5 @@
 # UAV Propeller Performance Analysis
 
-## Project Overview
-This repository contains a data science capstone project focused on analyzing, predicting, and optimizing the performance of propellers for Unmanned Aerial Vehicles (UAVs). The project leverages experimental and geometric data to build a predictive framework using machine learning, with further analysis performed using SQL and Tableau.
-
 ## Problem Statement
 The increasing use of small UAVs in both civil and military sectors has highlighted significant challenges in propulsion system optimization. Designing efficient propellers requires balancing trade-offs between size, power, and weight against critical performance metrics like range and endurance. This project addresses the aerodynamic complexities unique to small UAVs to enhance their overall performance.
 
