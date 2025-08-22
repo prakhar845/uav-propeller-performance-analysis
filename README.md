@@ -29,6 +29,8 @@ uav-propeller-performance-analysis/
 |── the least 100 performing propellers.sql                                         # SQL script (example)
 ├── .gitignore                                 # Git ignore file
 └── README.md                                  # Project README
+└── requirements.txt                           # Project dependencies
+
 
 ## Getting Started
 
